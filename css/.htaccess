@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^plomyczek\.css$ plomyczek-v2.0.190.css [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "^plomyczek(-v[0-9.]+)?\.css$">
+    Header always set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

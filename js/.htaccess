@@ -1,0 +1,16 @@
+# Wgraj ten plik jako .htaccess do katalogu:
+#   img/cms/plomyczek/js/
+# (tam leży plomyczek.js). To jedyny plik JS w tym folderze.
+#
+# Efekt: przeglądarka przy każdym wejściu sprawdza, czy plomyczek.js się zmienił
+# (lekki warunek 304) zamiast trzymać go przez 7 dni. Po każdej aktualizacji pliku
+# zmiany widać OD RAZU – bez czekania i bez podbijania ?v= w kodzie.
+# To ten sam mechanizm, który już działa na custom.css.
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.js$">
+    Header set Cache-Control "no-cache, must-revalidate, max-age=0"
+    Header unset Expires
+    Header set Expires 0
+  </FilesMatch>
+</IfModule>

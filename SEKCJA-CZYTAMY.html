@@ -1,0 +1,43 @@
+<div class="plm-page plm-page--czytamy-plomyczka">
+  <section class="enroll" id="zgloszenie">
+    <div class="wrap">
+      <h2 class="center">DOŁĄCZ DO AKCJI<br>#czytamyPłomyczka</h2>
+      <div class="center"><p>Zapraszamy placówki, organizacje, osoby prywatne i rodziny z całej Polski do wspólnego czytania 2 grudnia.</p></div>
+      <div class="form-card">
+        <h3 id="plm-signup-heading">Zgłoś udział w akcji</h3>
+        <p>Wspólnie pokażmy dzieciom, że każdy człowiek jest ważny, wartościowy i wyjątkowy.</p>
+        <form id="plm-signup" aria-labelledby="plm-signup-heading" action="/plomyczek/kontakt" method="post" data-plm-department="3" data-plm-rules-url="" data-plm-controller="">
+          <div class="form-grid">
+            <label>Rodzaj uczestnika
+              <select name="participant" required>
+                <option value="">Wybierz rodzaj uczestnika</option>
+                <option>Przedszkole</option>
+                <option>Szkoła podstawowa</option>
+                <option>Szkoła ponadpodstawowa</option>
+                <option>Biblioteka</option>
+                <option>Inna placówka / organizacja</option>
+                <option value="family">Osoba prywatna / rodzina</option>
+              </select>
+            </label>
+            <label><span id="plm-name-label">Nazwa placówki lub organizacji</span>
+              <input type="text" name="applicant" required maxlength="180" autocomplete="organization">
+            </label>
+            <label>Miejscowość<input type="text" name="town" required maxlength="100" autocomplete="address-level2"></label>
+            <label id="plm-contact-person">Osoba kontaktowa<input type="text" name="contact" required maxlength="120" autocomplete="name"></label>
+            <label>Adres e-mail<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+            <label>Orientacyjna liczba uczestników (opcjonalnie)<input name="participants" type="number" min="1" step="1" placeholder="Dzieci i dorośli łącznie"></label>
+            <label class="plm-wide">Dodatkowe informacje (opcjonalnie)<textarea name="notes" rows="3" maxlength="1200"></textarea></label>
+          </div>
+          <p class="plm-info"><span id="plm-controller"></span> Dane ze zgłoszenia posłużą do organizacji akcji i kontaktu w sprawie udziału. <a href="/plomyczek/strona/8-polityka-prywatnosci" id="plm-privacy" target="_blank" rel="noopener">Polityka prywatności</a></p>
+          <div id="plm-agreements" hidden>
+            <label><input type="checkbox" name="rules" required> <span>Akceptuję <a id="plm-rules" target="_blank" rel="noopener">regulamin akcji #CzytamyPłomyczka</a>.</span></label>
+            <label><input type="checkbox" name="psgdpr_consent_checkbox" value="1" required> <span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu obsługi zgłoszenia i kontaktu w sprawie akcji.</span></label>
+          </div>
+          <button class="cta" type="submit" disabled>Wyślij zgłoszenie <span class="arrow plm-icon-arrow" aria-hidden="true"></span></button>
+          <p role="status" aria-live="polite" class="status">Zapisy rozpoczną się po opublikowaniu regulaminu akcji i informacji o przetwarzaniu danych.</p>
+        </form>
+      </div>
+    </div>
+    <img src="/plomyczek/img/cms/plomyczek/icons/dekoracja-f6b6f5b9174ba7.svg" alt="" aria-hidden="true" class="wave" decoding="async" loading="lazy">
+  </section>
+</div>

@@ -1,0 +1,9 @@
+* text=auto
+*.css text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.htaccess text eol=lf
+*.docx binary
+*.woff2 binary
+*.pdf binary

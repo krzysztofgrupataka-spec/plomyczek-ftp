@@ -1,0 +1,41 @@
+/* "Dolacz do swiata Plomyczka" */
+.plm-page--poznaj-plomyczka #plom-join .wrap {
+  max-width: 1000px;
+}
+#plom-join .join-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(24px, 5vw, 64px);
+  max-width: 860px;
+  margin: 24px auto 0;
+}
+#plom-join .join-cover {
+  flex: 0 0 auto;
+  width: clamp(180px, 24vw, 280px);
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 12px rgba(51, 73, 50, 0.18));
+}
+#plom-join .join-copy {
+  flex: 1 1 380px;
+  min-width: 0;
+  max-width: 530px;
+  text-align: left;
+}
+#plom-join .join-copy h3 {
+  margin: 0 0 12px;
+}
+.plm-page--poznaj-plomyczka #plom-join .actions {
+  justify-content: flex-start;
+}
+.plm-page--poznaj-plomyczka #plom-join .actions .action {
+  min-height: 48px;
+  padding: 10px 23px;
+  border: 1px solid #354632;
+}
+.plm-page--poznaj-plomyczka #plom-join .actions .action.sun {
+  background: #fff9eb;
+  color: #354632;
+}

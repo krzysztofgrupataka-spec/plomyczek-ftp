@@ -1,0 +1,12 @@
+*.zip
+*.eml
+*.sql*
+*.env
+.env.*
+*.pem
+*.key
+*.log
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
